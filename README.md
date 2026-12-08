@@ -18,11 +18,12 @@ Or install manually per tool / globally — see **[INSTALL.md](INSTALL.md)**.
 
 Prefer 1-click MCP installs backed by an automated 8-point security scan, or looking for stack-specific **Pro skills** with runnable scripts, rubrics, and worked before/after examples?
 
-- **Bundle — [Detective-Zii Pro Suite (`$23`, Save 30% / `$10` off `$33`)](https://www.agensi.io/r/MUAMMARRM?to=/bundles/detective-zii-pro-suite&utm_source=github)** — All 3 Pro skills below in one bundle:
+- **Bundle — [Detective-Zii Pro Suite (`$23`, Save 30% / `$10` off `$33`)](https://www.agensi.io/r/MUAMMARRM?to=/bundles/detective-zii-pro-suite&utm_source=github)** — All 3 core Pro skills below in one bundle:
   - **[Forensic PR Reviewer (`$12`)](https://www.agensi.io/r/MUAMMARRM?to=/skills/forensic-pr-reviewer&utm_source=github)** — File-grouped PR & diff reviews (`CRITICAL`/`WARNING`/`SUGGESTION`), read-only Bash/PowerShell diff collectors, OWASP/race checklists, and false-positive filtering.
   - **[Pre-Push Leak Guard (`$9`)](https://www.agensi.io/r/MUAMMARRM?to=/skills/pre-push-leak-guard&utm_source=github)** — Read-only Python & PowerShell Git leak scanners plus stack-ready `.gitignore` presets catching `.env`, agent configs, dumps, and token assignments before push.
   - **[Anti-Slop Next.js Audit (`$12`)](https://www.agensi.io/r/MUAMMARRM?to=/skills/anti-slop-nextjs-audit&utm_source=github)** — Zero-dependency Python UI scanner + React/Next.js/Tailwind refactoring rules stripping badge overload, sparkle spam, robotic hype copy, and accessibility gaps.
-- **Free Verified Editions on Agensi:** [Be-Detective](https://www.agensi.io/r/MUAMMARRM?to=/skills/be-detective&utm_source=github) · [Hakim](https://www.agensi.io/r/MUAMMARRM?to=/skills/hakim&utm_source=github) · [Anti-Overengineering](https://www.agensi.io/r/MUAMMARRM?to=/skills/anti-overengineering&utm_source=github) · [All Creator Skills](https://www.agensi.io/r/MUAMMARRM?to=/creators/muammarrm&utm_source=github)
+- **Standalone Pro Add-On — [Playwright Anti Flake & Selector Guard (`$5`)](https://www.agensi.io/r/MUAMMARRM?to=/skills/playwright-anti-flake-and-selector-guard&utm_source=github)** — Zero-dependency, strictly read-only Python 3 E2E scanner catching `waitForTimeout` sleeps, `networkidle` hangs, non-retrying assertions, `:nth-child`/XPath selectors, `force: true` bypasses, and `beforeAll` shared page state across Playwright/Puppeteer tests.
+- **Free Verified Editions on Agensi:** [Be Detective](https://www.agensi.io/r/MUAMMARRM?to=/skills/be-detective&utm_source=github) · [Hakim](https://www.agensi.io/r/MUAMMARRM?to=/skills/hakim&utm_source=github) · [Anti Overengineering](https://www.agensi.io/r/MUAMMARRM?to=/skills/anti-overengineering&utm_source=github) · [All Creator Skills](https://www.agensi.io/r/MUAMMARRM?to=/creators/muammarrm&utm_source=github)
 
 ---
 
